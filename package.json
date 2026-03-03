@@ -1,12 +1,12 @@
 {
-  "name": "claude-code-memory",
+  "name": "@iflow-mcp/yuvalsuede-memory-mcp",
   "version": "1.2.1",
   "mcpName": "io.github.yuvalsuede/memory-mcp",
   "description": "Persistent memory for Claude Code — never lose context between sessions",
   "main": "dist/index.js",
   "module": "./src/index.ts",
   "bin": {
-    "memory-mcp": "dist/cli.js"
+    "iflow-mcp-yuvalsuede-memory-mcp": "dist/cli.js"
   },
   "files": [
     "dist",
